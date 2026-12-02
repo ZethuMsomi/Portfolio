@@ -31,7 +31,7 @@ const PROJECTS = [
   {
     title: "ZenEarth Weather",
     image: "assets/images/zen-earth-weather.png",
-    description: "A weather dashboard for Sandton, Johannesburg, laid out to show current temperature, an hourly forecast, humidity, wind, UV index and visibility.",
+    description: "ZenEarth Weather is a responsive weather dashboard that provides real-time weather information through a clean, intuitive interface. It displays current conditions, hourly forecasts and key weather metrics, including humidity, wind speed, UV index and visibility, helping users stay informed about the weather at a glance.",
     stack: ["HTML", "CSS", "JavaScript"],
     status: "Completed",
     repo: "https://github.com/ZethuMsomi/ZenEarth-Weather",
