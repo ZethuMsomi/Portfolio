@@ -4,7 +4,7 @@ const PROJECTS = [
   {
     title: "First Page",
     image: "",
-    description: "[Add a short description of this project]",
+    description: "First Page is a South African online bookstore where readers can explore books across multiple genres, discover trending titles, and enjoy a seamless shopping experience. It features a searchable catalogue, shopping cart, selectable delivery options, and a simulated checkout process.",
     stack: ["[Add technology stack]"],
     status: "Completed",
     repo: "https://github.com/ZethuMsomi/first-page-book-store",
