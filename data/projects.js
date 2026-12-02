@@ -13,7 +13,7 @@ const PROJECTS = [
   {
     title: "Finsta",
     image: "",
-    description: "[Add a short description of this project]",
+    description: "Finsta is a social media platform concept inspired by Instagram, designed around self-expression and personalisation. It explores a softer visual identity, allowing users to customise their profiles and app backgrounds with colours that reflect their individual style.",
     stack: ["[Add technology stack]"],
     status: "In progress",
     repo: "",
