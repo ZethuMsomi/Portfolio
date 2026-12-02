@@ -9,6 +9,6 @@ const JOURNEY = [
     { title: "Digital Inclusion Facilitator", text: "Teaching Python basics to youth centres." },
     { title: "NEMISA Discothon", text: "Second place with team Beyond Secure / TaxiFind.", tag: "2nd place" },
     { title: "AWS Amazon Q Hackathon", text: "Won second place in the Amazon Q hackathon.", tag: "2nd place" },
-    { title: "Box Fusion graduate programme hackathon", text: "Participated with the StepStack project." }
+    { title: "Box Fusion & NEMISA hackathon", text: "Participated with the StepStack project." }
   ]}
 ];
