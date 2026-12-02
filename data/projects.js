@@ -6,9 +6,9 @@ const PROJECTS = [
     image: "",
     description: "[Add a short description of this project]",
     stack: ["[Add technology stack]"],
-    status: "In progress",
+    status: "Completed",
     repo: "https://github.com/ZethuMsomi/first-page-book-store",
-    demo: ""
+    demo: "https://first-page-book-store.uzethum.workers.dev/?utm_source=chatgpt.com"
   },
   {
     title: "Finsta",
@@ -35,6 +35,6 @@ const PROJECTS = [
     stack: ["HTML", "CSS", "JavaScript"],
     status: "Completed",
     repo: "https://github.com/ZethuMsomi/ZenEarth-Weather",
-    demo: "https://zethumsomi.github.io/ZenEarth-Weather/"
+    demo: "https://zenearth-weather.uzethum.workers.dev/?utm_source=chatgpt.com"
   }
 ];

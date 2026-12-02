@@ -6,9 +6,9 @@ const JOURNEY = [
     { title: "Diploma in Culinary Arts", text: "[Add institution]" }
   ]},
   { heading: "Experience & milestones", items: [
-    { title: "Digital Inclusion Program Recruitment Facilitator", text: "Teaching Python basics to youth centres." },
+    { title: "Digital Inclusion Facilitator", text: "Teaching Python basics to youth centres." },
     { title: "NEMISA Discothon", text: "Second place with team Beyond Secure / TaxiFind.", tag: "2nd place" },
-    { title: "Node Engine hackathon", text: "Participated in the hackathon in Cape Town." },
+    { title: "AWS Amazon Q Hackathon", text: "Won second place in the Amazon Q hackathon.", tag: "2nd place" },
     { title: "Box Fusion graduate programme hackathon", text: "Participated with the StepStack project." }
   ]}
 ];
