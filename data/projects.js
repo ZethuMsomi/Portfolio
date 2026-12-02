@@ -3,7 +3,7 @@
 const PROJECTS = [
   {
     title: "First Page",
-    image: "",
+    image: "assets/images/first-page.png",
     description: "First Page is a South African online bookstore where readers can explore books across multiple genres, discover trending titles, and enjoy a seamless shopping experience. It features a searchable catalogue, shopping cart, selectable delivery options, and a simulated checkout process.",
     stack: ["[Add technology stack]"],
     status: "Completed",
@@ -30,7 +30,7 @@ const PROJECTS = [
   },
   {
     title: "ZenEarth Weather",
-    image: "",
+    image: "assets/images/zen-earth-weather.png",
     description: "A weather dashboard for Sandton, Johannesburg, laid out to show current temperature, an hourly forecast, humidity, wind, UV index and visibility.",
     stack: ["HTML", "CSS", "JavaScript"],
     status: "Completed",

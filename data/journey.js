@@ -3,7 +3,7 @@ const JOURNEY = [
   { heading: "Education", items: [
     { title: "Software Engineering", text: "WeThinkCode_", tag: "Currently studying" },
     { title: "Higher Certificate in Events Management", text: "Rosebank College" },
-    { title: "Diploma in Culinary Arts", text: "[Add institution]" }
+    { title: "Diploma in Culinary Arts", text: "International Hotel School" }
   ]},
   { heading: "Experience & milestones", items: [
     { title: "Digital Inclusion Facilitator", text: "Teaching Python basics to youth centres." },
