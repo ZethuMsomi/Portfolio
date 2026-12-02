@@ -1,0 +1,9 @@
+:root, [data-theme="soft-bloom"] {
+  --bg: #FFF9F4; --soft: #F7E4EB; --alt: #E9DDF4; --accent: #DDA5BB; --ink: #594653; --paper: #fffdfb;
+}
+[data-theme="rose-garden"] {
+  --bg: #FFF6F3; --soft: #F4D9DF; --alt: #E4EADB; --accent: #C9788F; --ink: #50333E; --paper: #fffcfa;
+}
+[data-theme="lavender-haze"] {
+  --bg: #FAF8FF; --soft: #E9DDF4; --alt: #F3E4EF; --accent: #AD93CE; --ink: #453B58; --paper: #fefdff;
+}

@@ -1,0 +1,40 @@
+// To add a project, copy one block. Leave repo/demo as "" until you have a link.
+// image: e.g. "assets/images/finsta.jpg" (leave "" to show the placeholder cover).
+const PROJECTS = [
+  {
+    title: "First Page",
+    image: "",
+    description: "[Add a short description of this project]",
+    stack: ["[Add technology stack]"],
+    status: "In progress",
+    repo: "https://github.com/ZethuMsomi/first-page-book-store",
+    demo: ""
+  },
+  {
+    title: "Finsta",
+    image: "",
+    description: "[Add a short description of this project]",
+    stack: ["[Add technology stack]"],
+    status: "In progress",
+    repo: "",
+    demo: ""
+  },
+  {
+    title: "Leak Proof",
+    image: "",
+    description: "A Java-based cybersecurity scanner that detects exposed secrets in project directories, assigns severity levels and stores the findings in SQLite.",
+    stack: ["Java 21", "Maven", "SQLite", "JDBC", "JUnit"],
+    status: "In progress",
+    repo: "https://github.com/ZethuMsomi/leak-proof",
+    demo: ""
+  },
+  {
+    title: "ZenEarth Weather",
+    image: "",
+    description: "A weather dashboard for Sandton, Johannesburg, laid out to show current temperature, an hourly forecast, humidity, wind, UV index and visibility.",
+    stack: ["HTML", "CSS", "JavaScript"],
+    status: "Completed",
+    repo: "https://github.com/ZethuMsomi/ZenEarth-Weather",
+    demo: "https://zethumsomi.github.io/ZenEarth-Weather/"
+  }
+];

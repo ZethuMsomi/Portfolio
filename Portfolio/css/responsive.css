@@ -1,0 +1,17 @@
+@media (max-width: 860px) {
+  .menu-btn { display: block; font: 500 .95rem "DM Sans", sans-serif; color: var(--ink); background: var(--paper); border: 1px solid var(--accent); border-radius: 99px; padding: .5rem 1.1rem; }
+  nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; background: var(--bg); padding: 1rem 1.25rem 1.5rem; border-bottom: 1px dashed var(--accent); max-height: calc(100svh - 4rem); overflow-y: auto; }
+  nav.open { display: flex; animation: drop .2s ease-out; }
+  nav ul { flex-direction: column; gap: .6rem; }
+  .themes { gap: 1rem; }
+  .themes button { width: 36px; height: 36px; }
+  .hero, .about, .journey-grid { grid-template-columns: minmax(0, 1fr); }
+  .hero { padding-block: 3rem 5rem; min-height: 0; }
+  .portrait { width: min(100%, 360px); }
+}
+@media (max-width: 640px) {
+  .project-grid, .contact-list { grid-template-columns: minmax(0, 1fr); }
+  section.wrap, .band { padding-block: 4rem; }
+  .paper { padding: 1.5rem; }
+}
+@keyframes drop { from { opacity: 0; translate: 0 -8px; } }
